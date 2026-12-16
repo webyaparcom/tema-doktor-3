@@ -8,10 +8,10 @@
     "ru": "Запись"
   },
   "description": {
-    "tr": "Hekim ve gün seçerek randevu talebi (demo).",
-    "en": "Appointment request by physician and day (demo).",
+    "tr": "Hekim ve gün seçerek randevu talebi.",
+    "en": "Appointment request by physician and day.",
     "ar": "طلب موعد باختيار الطبيب واليوم (تجريبي).",
-    "de": "Terminanfrage durch Auswahl von Arzt und Tag (Demo).",
+    "de": "Terminanfrage durch Auswahl von Arzt und Tag.",
     "ru": "Запрос на приём с выбором врача и дня (демо)."
   },
   "keyword": {
