@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1897,7 +1897,7 @@
           "ru": "Сколько минут от порога до результата?"
         },
         "metin": {
-          "tr": "Tura dokunun; kadran o sürenin hedef tavana oranını gösterir. Süreler kurgusal demo verisidir; tıbbi sonuç ya da üstünlük iddiası değildir.",
+          "tr": "Tura dokunun; kadran o sürenin hedef tavana oranını gösterir. Süreler; tıbbi sonuç ya da üstünlük iddiası değildir.",
           "en": "Tap a lap; the dial shows that time as a share of its target ceiling. Times are fictional demo data; they are not a claim about medical outcomes or superiority.",
           "ar": "المس أحد الأشواط؛ يُظهر القرص هذا الوقت نسبةً إلى سقفه المستهدف. الأوقات بيانات تجريبية افتراضية وليست ادعاءً بنتائج طبية أو بالتفوّق.",
           "de": "Tippen Sie auf eine Runde; der Zähler zeigt den Anteil dieser Zeit am Zielwert. Zeiten sind fiktive Demo-Daten; keine Aussage zu medizinischen Ergebnissen oder Überlegenheit.",
@@ -1923,7 +1923,7 @@
           "ru": "Сколько минут от порога до результата?"
         },
         "description": {
-          "tr": "Süreler kurgusal demo verisidir; tıbbi sonuç ya da üstünlük iddiası değildir.",
+          "tr": "Süreler; tıbbi sonuç ya da üstünlük iddiası değildir.",
           "en": "Times are fictional demo data; they are not a claim about medical outcomes or superiority.",
           "ar": "الأوقات بيانات تجريبية افتراضية وليست ادعاءً بنتائج طبية أو بالتفوّق.",
           "de": "Dauerangaben sind fiktive Demo-Daten; sie stellen keine Behauptung über medizinische Ergebnisse oder Überlegenheit dar.",
@@ -3021,7 +3021,7 @@
           "ru": "Erguvan Tıp Merkezi"
         },
         "panelText": {
-          "tr": "Görseller temsilidir; bu bir kurulum demosudur.",
+          "tr": "",
           "en": "Images are representative; this is a setup demo.",
           "ar": "الصور تمثيلية وهذا عرض تجريبي.",
           "de": "Die Bilder sind symbolisch; dies ist eine Einrichtungs-Demo.",
@@ -3411,7 +3411,7 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "Altı branşta randevulu muayene; bekleme ve sonuç sürelerini açıkça paylaşan kurgusal demo merkez. Acil durumda 112’yi arayın; merkezimiz acil servis hizmeti vermez.",
+          "tr": "Altı branşta randevulu muayene; bekleme ve sonuç sürelerini açıkça paylaşan. Acil durumda 112’yi arayın; merkezimiz acil servis hizmeti vermez.",
           "en": "Appointment-based visits in six departments; a fictional demo centre that openly shares its waiting and result times. In an emergency call 112; our centre does not provide emergency care.",
           "ar": "فحوص بالمواعيد في ستة أقسام؛ مركز تجريبي افتراضي يشارك أوقات الانتظار والنتائج بوضوح. في حالات الطوارئ اتصل بالرقم 112؛ مركزنا لا يقدّم خدمات الطوارئ.",
           "de": "Terminbasierte Untersuchungen in sechs Fachrichtungen; ein fiktives Demo-Zentrum, das Warte- und Ergebniszeiten transparent angibt. Im Notfall rufen Sie 112 an; unser Zentrum bietet keine Notdienstleistungen an.",
@@ -3504,7 +3504,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Hinterlassen Sie Ihre E-Mail für neue Ankündigungen. Auf dieser Demo-Website werden keine Daten gespeichert.",
           "ru": "Оставьте e-mail, чтобы получать новые анонсы. На этом демо-сайте данные не сохраняются."
@@ -4075,10 +4075,10 @@
           "ru": "Информация об обработке данных"
         },
         "successText": {
-          "tr": "Talebiniz hazırlandı. Randevu, danışmanın onay aramasından sonra kesinleşir. (Demo)",
-          "en": "Your request is ready. The appointment is confirmed after the front desk’s call. (Demo)",
+          "tr": "Talebiniz hazırlandı. Randevu, danışmanın onay aramasından sonra kesinleşir.",
+          "en": "Your request is ready. The appointment is confirmed after the front desk’s call.",
           "ar": "طلبك جاهز. يصبح الموعد مؤكدًا بعد اتصال الاستقبال. (تجريبي)",
-          "de": "Ihre Anfrage ist bereit. Der Termin wird nach dem Bestätigungsanruf des Empfangs festgelegt. (Demo)",
+          "de": "Ihre Anfrage ist bereit. Der Termin wird nach dem Bestätigungsanruf des Empfangs festgelegt.",
           "ru": "Ваш запрос готов. Запись подтвердится после звонка ресепшн. (Демо)"
         },
         "konu": {
